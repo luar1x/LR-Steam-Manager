@@ -1,0 +1,16 @@
+name: Özellik önerisi
+description: Yeni bir özellik ya da iyileştirme öner
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Öneri
+      description: Ne eklenmesini ya da değişmesini istiyorsun?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Neden?
+      description: Bu özellik hangi sorunu çözer, nasıl kullanırdın?
