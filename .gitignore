@@ -1,0 +1,12 @@
+dist/
+obj/
+*.exe
+*.zip
+*.pdb
+steam_api64.dll
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
