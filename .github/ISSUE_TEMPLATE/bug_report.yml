@@ -1,0 +1,57 @@
+name: Hata bildirimi
+description: Çalışmayan bir şeyi bildir
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bildirimden önce Steam'in açık ve hesabına giriş yapılmış olduğundan emin ol. Ayarlar penceresindeki **Steam API** satırı "Hazır" olmalı.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Bölüm
+      options:
+        - Achievement Manager
+        - Game Time Manager
+        - Manager Plan
+        - Ayarlar / Yedekleme
+        - Tepsi menüsü
+        - Diğer
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu?
+      description: Sorunu ve ne beklediğini kısaca anlat.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Nasıl tekrarlanır?
+      placeholder: |
+        1. Achievement Manager'da bir oyun seçtim
+        2. Üç başarımı seçip Aç'a bastım
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Oyun ve AppID
+      placeholder: "Portal 2 (620)"
+  - type: input
+    id: versions
+    attributes:
+      label: Sürüm
+      description: Ayarlar penceresinin en altındaki uygulama sürümü ve Windows sürümü.
+      placeholder: "LR Steam Manager 1.0.0, Windows 11 24H2"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Kayıt
+      description: Planın Kayıtlar bölümü ya da veri klasöründeki log.txt dosyasının ilgili kısmı. Kişisel bilgi içeren kısımları sil.
+      render: text
